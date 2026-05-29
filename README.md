@@ -1,2 +1,2 @@
-# Tree-sterility-analysis-using-ML-models-on-a-neural-network.
-A Machine Learning project over tree_sterility.csv dataset. 
+# Tree-sterility-analysis-using-ML
+A Machine Learning project on tree sterility analysis uses various ML models on a neural network. 
